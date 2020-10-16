@@ -3,7 +3,7 @@
 Namespace: [[BIExchangeRates.Client|BIExchangeRates.Client-Namespace]]  
 Assembly: BIExchangeRates.Client.dll  
   
-Provides a wrapper for the REST API of the currency exchange rates of Banca d'Italia.
+Provides a wrapper for the REST API of the currency exchange rates.
 
 ```c#
 public sealed class ExchangeRatesClient : IExchangeRatesClient
