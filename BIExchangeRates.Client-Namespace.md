@@ -13,3 +13,9 @@ Class|Description
 Interface|Description
 ---------|-----------
 [[IExchangeRatesClient\|IExchangeRatesClient-Interface]]|Defines a wrapper for the REST API of the currency exchange rates.
+
+## Enums
+
+Enum|Description
+----|-----------
+[[Language\|Language-Enum]]|Specifies the language of the results.
