@@ -19,11 +19,11 @@ Constructor|Description
 
 Method|Description
 ------|-----------
-[[GetAnnualAverageRates\|GetAnnualAverageRates-Method]]|Returns the annual average exchange rates for a specific year.
-[[GetAnnualTimeSeries\|GetAnnualTimeSeries-Method]]|Returns the annual average exchange rates of a currency for a specific year range.
-[[GetCurrencies\|GetCurrencies-Method]]|Returns the list of all the available currencies.
-[[GetDailyRates\|GetDailyRates-Method]]|Returns the daily exchange rates for a specific date.
-[[GetDailyTimeSeries\|GetDailyTimeSeries-Method]]|Returns the daily exchange rates of a currency for a specific date range.
-[[GetLatestRates\|GetLatestRates-Method]]|Returns the latest available exchange rates for all the valid currencies.
-[[GetMonthlyAverageRates\|GetMonthlyAverageRates-Method]]|Returns the monthly average exchange rates for specific month and year.
-[[GetMonthlyTimeSeries\|GetMonthlyTimeSeries-Method]]|Returns the monthly average exchange rates of a currency for a specific month range.
+[[GetAnnualAverageRates\|ExchangeRatesClient.GetAnnualAverageRates-Method]]|Returns the annual average exchange rates for a specific year.
+[[GetAnnualTimeSeries\|ExchangeRatesClient.GetAnnualTimeSeries-Method]]|Returns the annual average exchange rates of a currency for a specific year range.
+[[GetCurrencies\|ExchangeRatesClient.GetCurrencies-Method]]|Returns the list of all the available currencies.
+[[GetDailyRates\|ExchangeRatesClient.GetDailyRates-Method]]|Returns the daily exchange rates for a specific date.
+[[GetDailyTimeSeries\|ExchangeRatesClient.GetDailyTimeSeries-Method]]|Returns the daily exchange rates of a currency for a specific date range.
+[[GetLatestRates\|ExchangeRatesClient.GetLatestRates-Method]]|Returns the latest available exchange rates for all the valid currencies.
+[[GetMonthlyAverageRates\|ExchangeRatesClient.GetMonthlyAverageRates-Method]]|Returns the monthly average exchange rates for specific month and year.
+[[GetMonthlyTimeSeries\|ExchangeRatesClient.GetMonthlyTimeSeries-Method]]|Returns the monthly average exchange rates of a currency for a specific month range.
