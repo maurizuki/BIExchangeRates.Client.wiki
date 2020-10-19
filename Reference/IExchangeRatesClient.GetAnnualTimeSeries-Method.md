@@ -9,7 +9,7 @@ Returns the annual average exchange rates of a currency for a specific year rang
 Task<AnnualTimeSeriesModel> GetAnnualTimeSeries (int startYear, int endYear, string baseCurrencyIsoCode, string currencyIsoCode, Language language);
 ```
 
-## Parameters
+### Parameters
 
 Parameter|Type|Description
 ---------|----|-----------
@@ -19,7 +19,7 @@ baseCurrencyIsoCode|String|The ISO code of the required currency (case insensiti
 currencyIsoCode|String|The ISO code of the reference currency ("EUR", "USD" or "ITL", case insensitive).
 language|[[Language\|Language-Enum]]|The language of the returned data.
 
-## Returns
+### Returns
 
 **Task<[[AnnualTimeSeriesModel|AnnualTimeSeriesModel-Class]]>**  
 A task that represents the asynchronous operation. The task result contains the annual average exchange rates of a currency for a specific year range.

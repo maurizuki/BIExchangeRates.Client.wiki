@@ -9,13 +9,13 @@ Returns the list of all the available currencies.
 Task<CurrenciesModel> GetCurrencies (Language language);
 ```
 
-## Parameters
+### Parameters
 
 Parameter|Type|Description
 ---------|----|-----------
 language|[[Language\|Language-Enum]]|The language of the returned data.
 
-## Returns
+### Returns
 
 **Task<[[CurrenciesModel|CurrenciesModel-Class]]>**  
 A task that represents the asynchronous operation. The task result contains the list of all the available currencies.
