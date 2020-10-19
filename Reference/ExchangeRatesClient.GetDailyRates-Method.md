@@ -30,7 +30,7 @@ language|[[Language\|Language-Enum]]|The language of the returned data.
 
 ### Returns
 
-**Task<[[CurrenciesModel|CurrenciesModel-Class]]>**  
+**Task<[[DailyRatesModel|DailyRatesModel-Class]]>**  
 A task that represents the asynchronous operation. The task result contains the daily exchange rates for a specific date for all the available currencies.  
 
 ## GetDailyRates(DateTime, IEnumerable&lt;String&gt;, String, Language)
@@ -52,5 +52,5 @@ language|[[Language\|Language-Enum]]|The language of the returned data.
 
 ### Returns
 
-**Task<[[CurrenciesModel|CurrenciesModel-Class]]>**  
+**Task<[[DailyRatesModel|DailyRatesModel-Class]]>**  
 A task that represents the asynchronous operation. The task result contains the daily exchange rates for a specific date for a list of currencies.
