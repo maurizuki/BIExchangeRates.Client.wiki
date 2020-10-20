@@ -9,8 +9,8 @@ Returns the daily exchange rates for a specific date.
 
 Overload|Description
 --------|-----------
-[[GetDailyRates(DateTime, String, Language)\|ExchangeRatesClient.GetDailyRates-Method#getdailyratesdatetime-string-language]]|Returns the daily exchange rates for a specific date for all the available currencies.
-[[GetDailyRates(DateTime, IEnumerable&lt;String&gt;, String, Language)\|ExchangeRatesClient.GetDailyRates-Method#getdailyratesdatetime-ienumerablestring-string-language]]|Returns the daily exchange rates for a specific date for a list of currencies.
+[[GetDailyRates(DateTime, String, Language)\|IExchangeRatesClient.GetDailyRates-Method#getdailyratesdatetime-string-language]]|Returns the daily exchange rates for a specific date for all the available currencies.
+[[GetDailyRates(DateTime, IEnumerable&lt;String&gt;, String, Language)\|IExchangeRatesClient.GetDailyRates-Method#getdailyratesdatetime-ienumerablestring-string-language]]|Returns the daily exchange rates for a specific date for a list of currencies.
 
 ## GetDailyRates(DateTime, String, Language)
 
