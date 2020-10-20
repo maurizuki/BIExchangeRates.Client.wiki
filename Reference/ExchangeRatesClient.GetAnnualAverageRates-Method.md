@@ -9,10 +9,10 @@ Returns the annual average exchange rates for a specific year.
 
 Overload|Description
 --------|-----------
-[[GetAnnualAverageRates(int, String, Language)\|ExchangeRatesClient.GetAnnualAverageRates-Method#getannualaverageratesint-string-language]]|Returns the annual average exchange rates for a specific year for all the available currencies.
-[[GetAnnualAverageRates(int, IEnumerable&lt;String&gt;, String, Language)\|ExchangeRatesClient.GetAnnualAverageRates-Method#getannualaverageratesint-ienumerablestring-string-language]]|Returns the annual average exchange rates for a specific year for a list of currencies.
+[[GetAnnualAverageRates(Int32, String, Language)\|ExchangeRatesClient.GetAnnualAverageRates-Method#getannualaverageratesint32-string-language]]|Returns the annual average exchange rates for a specific year for all the available currencies.
+[[GetAnnualAverageRates(Int32, IEnumerable&lt;String&gt;, String, Language)\|ExchangeRatesClient.GetAnnualAverageRates-Method#getannualaverageratesint32-ienumerablestring-string-language]]|Returns the annual average exchange rates for a specific year for a list of currencies.
 
-## GetAnnualAverageRates(int, String, Language)
+## GetAnnualAverageRates(Int32, String, Language)
 
 Returns the annual average exchange rates for a specific year for all the available currencies.
 
@@ -24,7 +24,7 @@ public async Task<AnnualAverageRatesModel> GetAnnualAverageRates (int year, stri
 
 Parameter|Type|Description
 ---------|----|-----------
-year|int|The reference year for the exchange rates.
+year|Int32|The reference year for the exchange rates.
 currencyIsoCode|String|The ISO code of the reference currency ("EUR", "USD" or "ITL", case insensitive).
 language|[[Language\|Language-Enum]]|The language of the returned data.
 
@@ -33,7 +33,7 @@ language|[[Language\|Language-Enum]]|The language of the returned data.
 **Task<[[AnnualAverageRatesModel|AnnualAverageRatesModel-Class]]>**  
 A task that represents the asynchronous operation. The task result contains the annual average exchange rates for a specific year for all the available currencies.
 
-## GetAnnualAverageRates(int, IEnumerable&lt;String&gt;, String, Language)
+## GetAnnualAverageRates(Int32, IEnumerable&lt;String&gt;, String, Language)
 
 Returns the annual average exchange rates for a specific year for a list of currencies.
 
@@ -45,7 +45,7 @@ public async Task<AnnualAverageRatesModel> GetAnnualAverageRates (int year, IEnu
 
 Parameter|Type|Description
 ---------|----|-----------
-year|int|The reference year for the exchange rates.
+year|Int32|The reference year for the exchange rates.
 baseCurrencyIsoCodes|IEnumerable&lt;String&gt;|The list of ISO codes of the required currencies (case insensitive).
 currencyIsoCode|String|The ISO code of the reference currency ("EUR", "USD" or "ITL", case insensitive).
 language|[[Language\|Language-Enum]]|The language of the returned data.
