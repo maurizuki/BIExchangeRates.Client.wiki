@@ -6,7 +6,7 @@ Assembly: BIExchangeRates.Client.dll
 Returns the latest available exchange rates for all the valid currencies.
 
 ```c#
-Task<LatestRatesModel> GetLatestRates (Language language);
+Task<LatestRatesModel> GetLatestRates (Language language = Language.En);
 ```
 
 ### Parameters

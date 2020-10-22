@@ -6,7 +6,7 @@ Assembly: BIExchangeRates.Client.dll
 Returns the list of all the available currencies.
 
 ```c#
-Task<CurrenciesModel> GetCurrencies (Language language);
+Task<CurrenciesModel> GetCurrencies (Language language = Language.En);
 ```
 
 ### Parameters

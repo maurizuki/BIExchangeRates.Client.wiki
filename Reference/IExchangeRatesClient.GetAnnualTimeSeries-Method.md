@@ -6,7 +6,7 @@ Assembly: BIExchangeRates.Client.dll
 Returns the annual average exchange rates of a currency for a specific year range.
 
 ```c#
-Task<AnnualTimeSeriesModel> GetAnnualTimeSeries (int startYear, int endYear, string baseCurrencyIsoCode, string currencyIsoCode, Language language);
+Task<AnnualTimeSeriesModel> GetAnnualTimeSeries (int startYear, int endYear, string baseCurrencyIsoCode, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters

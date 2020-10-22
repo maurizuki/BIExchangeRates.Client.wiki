@@ -17,7 +17,7 @@ Overload|Description
 Returns the monthly average exchange rates for specific month and year for all the available currencies.
 
 ```c#
-Task<MonthlyAverageRatesModel> GetMonthlyAverageRates (int month, int year, string currencyIsoCode, Language language);
+Task<MonthlyAverageRatesModel> GetMonthlyAverageRates (int month, int year, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters
@@ -39,7 +39,7 @@ A task that represents the asynchronous operation. The task result contains the 
 Returns the monthly average exchange rates for specific month and year for a list of currencies.
 
 ```c#
-Task<MonthlyAverageRatesModel> GetMonthlyAverageRates (int month, int year, IEnumerable<string> baseCurrencyIsoCodes, string currencyIsoCode, Language language);
+Task<MonthlyAverageRatesModel> GetMonthlyAverageRates (int month, int year, IEnumerable<string> baseCurrencyIsoCodes, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters

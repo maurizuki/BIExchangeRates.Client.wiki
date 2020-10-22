@@ -6,7 +6,7 @@ Assembly: BIExchangeRates.Client.dll
 Returns the daily exchange rates of a currency for a specific date range.
 
 ```c#
-Task<DailyTimeSeriesModel> GetDailyTimeSeries (DateTime startDate, DateTime endDate, string baseCurrencyIsoCode, string currencyIsoCode, Language language);
+Task<DailyTimeSeriesModel> GetDailyTimeSeries (DateTime startDate, DateTime endDate, string baseCurrencyIsoCode, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters

@@ -17,7 +17,7 @@ Overload|Description
 Returns the daily exchange rates for a specific date for all the available currencies.
 
 ```c#
-Task<DailyRatesModel> GetDailyRates (DateTime referenceDate, string currencyIsoCode, Language language);
+Task<DailyRatesModel> GetDailyRates (DateTime referenceDate, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters
@@ -38,7 +38,7 @@ A task that represents the asynchronous operation. The task result contains the 
 Returns the daily exchange rates for a specific date for a list of currencies.
 
 ```c#
-Task<DailyRatesModel> GetDailyRates (DateTime referenceDate, IEnumerable<string> baseCurrencyIsoCodes, string currencyIsoCode, Language language);
+Task<DailyRatesModel> GetDailyRates (DateTime referenceDate, IEnumerable<string> baseCurrencyIsoCodes, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters

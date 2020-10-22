@@ -6,7 +6,7 @@ Assembly: BIExchangeRates.Client.dll
 Returns the monthly average exchange rates of a currency for a specific month range.
 
 ```c#
-Task<MonthlyTimeSeriesModel> GetMonthlyTimeSeries (int startMonth, int startYear, int endMonth, int endYear, string baseCurrencyIsoCode, string currencyIsoCode, Language language);
+Task<MonthlyTimeSeriesModel> GetMonthlyTimeSeries (int startMonth, int startYear, int endMonth, int endYear, string baseCurrencyIsoCode, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters

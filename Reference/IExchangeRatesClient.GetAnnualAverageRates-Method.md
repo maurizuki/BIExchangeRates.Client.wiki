@@ -17,7 +17,7 @@ Overload|Description
 Returns the annual average exchange rates for a specific year for all the available currencies.
 
 ```c#
-Task<AnnualAverageRatesModel> GetAnnualAverageRates (int year, string currencyIsoCode, Language language);
+Task<AnnualAverageRatesModel> GetAnnualAverageRates (int year, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters
@@ -38,7 +38,7 @@ A task that represents the asynchronous operation. The task result contains the 
 Returns the annual average exchange rates for a specific year for a list of currencies.
 
 ```c#
-Task<AnnualAverageRatesModel> GetAnnualAverageRates (int year, IEnumerable<string> baseCurrencyIsoCodes, string currencyIsoCode, Language language);
+Task<AnnualAverageRatesModel> GetAnnualAverageRates (int year, IEnumerable<string> baseCurrencyIsoCodes, string currencyIsoCode, Language language = Language.En);
 ```
 
 ### Parameters
