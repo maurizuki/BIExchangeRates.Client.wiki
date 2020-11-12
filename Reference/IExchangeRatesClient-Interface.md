@@ -1,4 +1,4 @@
-# ExchangeRatesClient Class
+# IExchangeRatesClient Interface
 
 Namespace: [[BIExchangeRates.Client|BIExchangeRates.Client-Namespace]]  
 Assembly: BIExchangeRates.Client.dll  
@@ -8,6 +8,9 @@ Defines a wrapper for the REST API of the currency exchange rates.
 ```c#
 public interface IExchangeRatesClient
 ```
+
+Derived
+* [[BIExchangeRates.Client.ExchangeRatesClient|ExchangeRatesClient-Class]]
 
 ## Methods
 
