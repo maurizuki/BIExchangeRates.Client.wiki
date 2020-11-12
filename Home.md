@@ -7,7 +7,7 @@ A .NET wrapper for the REST API of the currency exchange rates of [Banca d'Itali
 
 ## Getting started
 
-To start using BIExchangeRates.Client in your project, install the package with the Nuget Package Manager:
+To start using BIExchangeRates.Client in your project, install the package with the NuGet Package Manager:
 
 ```PowerShell
 PM> Install-Package BIExchangeRates.Client
