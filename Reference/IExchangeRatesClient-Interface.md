@@ -9,8 +9,7 @@ Defines a wrapper for the REST API of the currency exchange rates.
 public interface IExchangeRatesClient
 ```
 
-Derived
-* [[BIExchangeRates.Client.ExchangeRatesClient|ExchangeRatesClient-Class]]
+Derived: [[ExchangeRatesClient|ExchangeRatesClient-Class]]
 
 ## Methods
 
