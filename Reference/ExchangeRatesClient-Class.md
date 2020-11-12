@@ -9,6 +9,9 @@ Provides a wrapper for the REST API of the currency exchange rates.
 public sealed class ExchangeRatesClient : IExchangeRatesClient
 ```
 
+Inheritance: Object &rarr; ExchangeRatesClient  
+Implements: [[IExchangeRatesClient|IExchangeRatesClient-Interface]]
+
 ## Constructors
 
 Constructor|Description
