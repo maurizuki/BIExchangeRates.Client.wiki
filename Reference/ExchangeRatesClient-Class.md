@@ -9,14 +9,16 @@ Provides a wrapper for the REST API of the currency exchange rates.
 public sealed class ExchangeRatesClient : IExchangeRatesClient
 ```
 
-Inheritance: Object &rarr; ExchangeRatesClient  
+Inheritance: Object &rarr; HttpMessageInvoker &rarr; [HttpClient](https://docs.microsoft.com/dotnet/api/system.net.http.httpclient) &rarr; ExchangeRatesClient  
 Implements: [[IExchangeRatesClient|IExchangeRatesClient-Interface]]
 
 ## Constructors
 
 Constructor|Description
 -----------|-----------
-[[ExchangeRatesClient()\|ExchangeRatesClient-Constructors]]|Initializes a new instance of the ```ExchangeRatesClient``` class.
+[[ExchangeRatesClient()\|ExchangeRatesClient-Constructors#exchangeratesclient]]|Initializes a new instance of the ```ExchangeRatesClient``` class using a ```HttpClientHandler``` that is disposed when this instance is disposed.
+[[ExchangeRatesClient(HttpMessageHandler)\|ExchangeRatesClient-Constructors#exchangeratesclienthttpmessagehandler]]|Initializes a new instance of the ```ExchangeRatesClient``` class with the specified handler. The handler is disposed when this instance is disposed.
+[[ExchangeRatesClient(HttpMessageHandler, Boolean)\|ExchangeRatesClient-Constructors#exchangeratesclienthttpmessagehandler-boolean]]|Initializes a new instance of the ```ExchangeRatesClient``` class with the provided handler, and specifies whether that handler should be disposed when this instance is disposed.
 
 ## Methods
 
