@@ -6,7 +6,7 @@ Assembly: BIExchangeRates.Client.dll
 Provides a wrapper for the REST API of the currency exchange rates.
 
 ```c#
-public sealed class ExchangeRatesClient : IExchangeRatesClient
+public sealed class ExchangeRatesClient : HttpClient, IExchangeRatesClient
 ```
 
 Inheritance: Object &rarr; HttpMessageInvoker &rarr; [HttpClient](https://docs.microsoft.com/dotnet/api/system.net.http.httpclient) &rarr; ExchangeRatesClient  
