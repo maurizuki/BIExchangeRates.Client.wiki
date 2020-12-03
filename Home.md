@@ -15,6 +15,23 @@ PM> Install-Package BIExchangeRates.Client
 
 The console application [BIExchangeRates.Console](https://github.com/maurizuki/BIExchangeRates.Client/tree/master/BIExchangeRates.Console) is intended as an example on how to use the REST API wrapper in a real scenario.
 
+## Remarks
+
+The class ExchangeRatesClient is derived from [HttpClient](https://docs.microsoft.com/dotnet/api/system.net.http.httpclient) that is intended to be instantiated once and re-used throughout the life of an application. Instantiating an ExchangeRatesClient class for every request will exhaust the number of sockets available under heavy loads. This will result in SocketException errors. Below is an example using ExchangeRatesClient correctly.
+
+```C#
+public class GoodController : ApiController
+{
+    private static readonly ExchangeRatesClient ExchangeRatesClient;
+
+    static GoodController()
+    {
+        ExchangeRatesClient = new ExchangeRatesClient();
+    }
+}
+```
+
 ## Documentation
 
 * [[BIExchangeRates.Client 1.0 Reference|BIExchangeRates.Client-1.0]]
+* [REST API documentation](https://tassidicambio.bancaditalia.it/assets/files/Operating_Instructions.pdf)
